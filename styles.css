@@ -101,3 +101,22 @@ th, td { border-bottom: 1px solid var(--line); padding: .7rem .6rem; text-align:
 @media (max-width: 26rem) { .top nav a { padding: 0 .55rem; font-size: .9rem; } .mark { font-size: 1.4rem; } }
 /* Narrowest phones: the links drop under the name, so none is cut off. */
 @media (max-width: 23rem) { .top .wrap { flex-wrap: wrap; row-gap: 0; padding-block: .35rem; } .top nav { margin-left: -.55rem; } }
+
+/* Features and plans */
+.more { margin-top: 1.5rem; }
+.intro { padding-top: 3rem; }
+.intro h1 { margin-bottom: .8rem; }
+.intro .lede { margin-bottom: 0; max-width: 46ch; }
+.intro + section { padding-top: 2rem; }
+.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.plan { background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); padding: 1.4rem; }
+.plan h3 { color: var(--accent); }
+.plan ul { list-style: none; padding: 0; margin-top: .6rem; }
+.plan li { padding: .5rem 0; font-size: .98rem; }
+.plan li + li { border-top: 1px solid var(--line); }
+.tag { display: inline-block; margin-left: .35rem; padding: 0 .5rem; border-radius: 999px; background: var(--raised); border: 1px solid var(--edge); color: var(--accent); font-size: .72rem; font-weight: 700; vertical-align: .08em; white-space: nowrap; }
+.intro + section .plans { margin-top: 0; }
+@media (max-width: 52rem) {
+  .intro { padding-top: 2rem; }
+  .plans { grid-template-columns: minmax(0, 1fr); }
+}
