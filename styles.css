@@ -99,3 +99,5 @@ th, td { border-bottom: 1px solid var(--line); padding: .7rem .6rem; text-align:
   td:nth-child(3)::before { content: "Optional? "; font-weight: 700; }
 }
 @media (max-width: 26rem) { .top nav a { padding: 0 .55rem; font-size: .9rem; } .mark { font-size: 1.4rem; } }
+/* Narrowest phones: the links drop under the name, so none is cut off. */
+@media (max-width: 23rem) { .top .wrap { flex-wrap: wrap; row-gap: 0; padding-block: .35rem; } .top nav { margin-left: -.55rem; } }
