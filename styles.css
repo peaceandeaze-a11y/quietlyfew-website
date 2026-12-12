@@ -3,6 +3,7 @@
 /* Hallmark · waive 65 · tokens copied from Theme.kt LightPalette · the cream paper is the app's own, pinned by the request */
 @font-face { font-family: "Plus Jakarta Sans"; src: url("plus_jakarta_sans.ttf") format("truetype"); font-weight: 200 800; font-display: swap; }
 :root {
+  color-scheme: only light; /* stops phone browsers from darkening the page */
   --font: "Plus Jakarta Sans", system-ui, sans-serif;
   --ink: #063F37; --muted: #46655E; --accent: #0A5F54; --card: #FFFFFF; --raised: #EEFBF6;
   --cream: #FFFDF4; --cream-2: #FAECC4; --cream-3: #E4C583; --line: #E5EFEC; --edge: rgba(10,95,84,.09);
