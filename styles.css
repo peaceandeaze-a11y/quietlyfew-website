@@ -20,6 +20,11 @@ body { font-family: var(--font); color: var(--ink); line-height: 1.6; font-size:
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--accent); }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+a { scroll-margin-top: 4.5rem; } /* a focused link never hides under the sticky header */
+main { scroll-margin-top: 4rem; }
+.skip { position: absolute; left: -999rem; z-index: 10; padding: .7rem 1.1rem; border-radius: 999px; background: var(--card); box-shadow: var(--shadow); font-weight: 700; }
+.skip:focus { left: 1rem; top: .6rem; }
+main:focus { outline: none; }
 .wrap { width: min(var(--wrap), 100% - 2.5rem); margin-inline: auto; }
 h1, h2, h3 { line-height: 1.15; letter-spacing: -.015em; font-weight: 600; overflow-wrap: break-word; min-width: 0; }
 h1 { font-size: clamp(2.4rem, 5.4vw, 4rem); }
