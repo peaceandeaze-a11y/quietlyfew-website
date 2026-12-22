@@ -29,7 +29,7 @@
 </div></header>
 <main id="main" tabindex="-1">
 <div class="wrap doc"><div class="card"><h1>Quietly Privacy Policy</h1>
-<p class="muted">Applies to the Quietly Android app, version 0.9.0 and later. Effective 20 December 2026.</p>
+<p class="muted">Applies to the Quietly Android app, version 0.9.0 and later. Effective 22 December 2026.</p>
 
 <p><strong>In short:</strong> Quietly decides what happens to ordinary phone calls (and, if you choose, some notifications) on your phone. Your contacts, rules, call history and notification history stay on your phone. Quietly has no account and does not upload them. The only data that leaves your phone is sent by Google's services described in section 4.</p>
 
@@ -41,8 +41,8 @@
 <div class="table"><table>
 <tr><th>What</th><th>Why</th><th>Optional?</th></tr>
 <tr><td>Incoming call numbers (as Android's call-screening app)</td><td>To silence, reject or allow each call by your rules.</td><td>Needed for the app's main job. You choose Quietly as your call-screening app in Android.</td></tr>
-<tr><td>Your contacts (read)</td><td>To recognise saved contacts, to let you pick people to always allow, and to show names.</td><td>Yes; manual number entry works without it.</td></tr>
-<tr><td>Your contacts (change stars)</td><td>With "Star my people" on (it is on by default), Quietly puts a star on the people you add to Always allowed (not temporary passes), in your phone's own Contacts, so that Android's Do Not Disturb ("starred contacts only") lets them ring. It changes nothing else about a contact. When you remove someone, or switch "Star my people" off, it takes away only the stars it added itself; a contact you had already starred stays starred. This needs the permission to change contacts, which Quietly asks for with an explanation. Nothing is sent anywhere.</td><td>Yes. Switch off "Star my people" (People, Permissions) or refuse the permission; everything else works.</td></tr>
+<tr><td>Your contacts (read)</td><td>To recognise saved contacts, to let you pick people to always allow, and to show names.</td><td>No. Needed before a quiet time can start.</td></tr>
+<tr><td>Your contacts (change stars)</td><td>With "Star my people" on (it is on by default), Quietly puts a star on the people you add to Always allowed (not temporary passes), in your phone's own Contacts, so that Android's Do Not Disturb ("starred contacts only") lets them ring. It changes nothing else about a contact. When you remove someone, or switch "Star my people" off, it takes away only the stars it added itself; a contact you had already starred stays starred. This needs the permission to change contacts, which Quietly asks for with an explanation. Quietly sends nothing anywhere. If your contacts sync with an account, such as Google, your phone may sync the star like any other contact change.</td><td>Yes. Switch off "Star my people" (People, Permissions) and everything else works.</td></tr>
 <tr><td>Your calendar</td><td>Only if you turn on calendar rules, to start a profile during meetings. Quietly saves the calendar account you choose (usually your email address), which calendars start which profile, and any meetings you skip.</td><td>Yes.</td></tr>
 <tr><td>Notifications (notification access)</td><td>With this access on, Android passes every app's notifications to Quietly, and Quietly keeps a list of which apps have sent one (up to 300), so you can pick them for muting. If you turn on muting or the digest, it holds the notifications of apps you choose and sees the app name, and the title and text if the app provides them. To let messages from people you name still come through, it reads the sender's number when the app provides it. If you turn that on, it removes the Phone app's missed-call alert for a call Quietly held. If you turn on "Silence WhatsApp calls too", it reads who is calling from WhatsApp's incoming call notification: a silenced caller goes on the short list of recently muted callers, not into your call history, and a scrambled copy of the number may be kept on your phone for the "calls again" rule. In quiet time it then puts your phone on silent, which can show as Do Not Disturb, and restores it afterwards. It also keeps Full Focus running if Android stops Quietly.</td><td>Yes. Needed for these features.</td></tr>
 <tr><td>The list of apps on your phone</td><td>To let you choose which apps to mute, or to keep open in Full Focus. The list is not sent anywhere.</td><td>Yes. Only read for these two features.</td></tr>
@@ -79,7 +79,7 @@
 <li>There is no Quietly account, so there is no account to delete.</li>
 <li>Remove people, rules and history inside the app at any time, or clear everything by clearing Quietly's data or uninstalling it in Android settings.</li>
 <li>If you turn on External automation (off by default), another app on your phone that has your key, such as Tasker, can start, end, extend or pause quiet time and open or close the delivery window. Quietly replies only that the request was processed or denied.</li>
-<li>Change or withdraw any permission in Android settings; the matching feature then stops. Calls and the rest of the app keep working.</li>
+<li>Change or withdraw any permission in Android settings; the matching feature then stops. Without contacts access or the call-screening role, Quietly cannot start a quiet time.</li>
 <li>To ask about data Google's services collected, use your Google account's privacy controls or contact Google.</li>
 </ul>
 
